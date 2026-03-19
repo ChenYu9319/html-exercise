@@ -1,0 +1,32 @@
+table,th,td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+.product-2{
+    color: red;
+}
+.product-1-price{
+    font-size: 20px;
+    color: skyblue;
+}
+#laptop_title{
+    border: 5px solid pink;
+    padding: 20px;
+    margin: 80px;
+}
+#smartphone_title{
+    border: 5px solid pink;
+    margin-top: 50px;
+    padding: 20px;
+}
+:root{
+    background-color:bisque;
+}
+#product-3{
+    background-color: azure;
+    height: 550px;
+    width: 1100px;;
+}
+#p3-image{
+    width: 20%;;
+}
